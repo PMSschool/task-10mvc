@@ -1,0 +1,31 @@
+﻿@model IEnumerable<Appointment>
+
+@{
+    ViewData["Title"] = "Appointments List";
+}
+
+<h2 class="text-center bg-primary p-4 text-white">Appointments List</h2>
+
+<table class="table table-bordered mt-5">
+    <thead class="text-center">
+        <tr>
+            <th class="col-2 bg-primary text-white">Doctor Name</th>
+            <th class="col-2 bg-primary text-white">Patient Name</th>
+            <th class="col-2 bg-primary text-white">Phone</th>
+            <th class="col-2 bg-primary text-white">Date & Time</th>
+            <th class="col-4 bg-primary text-white">Message</th>
+        </tr>
+    </thead>
+    <tbody class="text-center m-3">
+        @foreach (var app in Model)
+        {
+            <tr>
+                <td >@app.doctor?.Name</td>
+                <td>@app.Name</td>
+                <td>@app.phone</td>
+                <td>@app.DateTime.ToString("yyyy-MM-dd HH:mm")</td>
+                <td>@app.message</td>
+            </tr>
+        }
+    </tbody>
+</table>

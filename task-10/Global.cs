@@ -1,0 +1,2 @@
+﻿global using system_management_doctor.Models;
+global using system_management_doctor.DataAccess;
